@@ -1,0 +1,416 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Dịch Live">
+<meta name="theme-color" content="#0b0f17">
+<link rel="apple-touch-icon" href="data:image/png;base64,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">
+<title>Dịch Live</title>
+<style>
+:root{--bg:#0b0f17;--card:#151b27;--line:#222b3b;--txt:#e8edf5;--mut:#8b97ab;--acc:#4f8cff;--ok:#2ecc71;--bad:#ff6b6b}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;height:100%;background:var(--bg);color:var(--txt);font:16px/1.45 -apple-system,system-ui,sans-serif}
+#app{display:flex;flex-direction:column;height:100vh;height:100dvh;padding-top:env(safe-area-inset-top)}
+main{flex:1;position:relative;overflow:hidden}
+section{display:none;position:absolute;inset:0;overflow-y:auto;padding:0 14px 16px;-webkit-overflow-scrolling:touch}
+section.on{display:block}
+nav{display:flex;border-top:1px solid var(--line);background:#0e131d;padding-bottom:env(safe-area-inset-bottom)}
+nav button{flex:1;padding:13px 4px;background:none;border:0;color:var(--mut);font-size:14px}
+nav button.on{color:var(--acc);font-weight:600}
+.bar{position:sticky;top:0;background:var(--bg);padding:12px 0 10px;z-index:5;border-bottom:1px solid var(--line);margin-bottom:10px}
+.row{display:flex;gap:8px}
+button.b,label.b{flex:1;text-align:center;padding:12px 10px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--txt);font-size:15px;font-weight:600}
+button.p,label.p{background:var(--acc);border-color:var(--acc);color:#fff}
+button.r{background:var(--bad);border-color:var(--bad);color:#fff}
+button.b:disabled{opacity:.5}
+.st{font-size:13px;color:var(--mut);margin-top:8px;display:flex;justify-content:space-between;gap:8px}
+#lvl{height:5px;border-radius:3px;background:var(--line);margin-top:8px;overflow:hidden}
+#lvl i{display:block;height:100%;width:0;background:var(--ok);transition:width .08s}
+.hint{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px;color:var(--mut);font-size:14px}
+.hint b{color:var(--txt)}
+.it{padding:10px 0;border-bottom:1px solid var(--line)}
+.it .vi{font-size:19px;font-weight:600}
+.it .src{font-size:13px;color:var(--mut);margin-top:2px}
+.it.err .vi{color:var(--bad);font-size:14px;font-weight:400}
+.c{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin-bottom:8px}
+.c .u{font-size:12px;color:var(--acc);font-weight:600}
+.c .t{font-size:16px}
+.c .v{display:none;margin-top:6px;padding-top:6px;border-top:1px dashed var(--line);font-size:17px;font-weight:600;color:#9be3b1}
+textarea,input,select{width:100%;padding:11px 12px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--txt);font-size:16px;font-family:inherit}
+textarea{min-height:84px;resize:vertical}
+.f{margin:12px 0 4px;font-size:13px;color:var(--mut)}
+h3{margin:16px 0 8px;font-size:15px}
+#pv{position:fixed;right:0;bottom:0;width:2px;height:2px;opacity:.01;pointer-events:none}
+</style>
+</head>
+<body>
+<div id="app">
+<main>
+<!-- LIVE -->
+<section id="live" class="on">
+  <div class="bar">
+    <div class="row">
+      <button id="go" class="b p">▶ Bắt đầu nghe</button>
+      <button id="pipb" class="b">🪟 Cửa sổ nổi</button>
+    </div>
+    <div id="lvl"><i></i></div>
+    <div class="st"><span id="stat">Chưa chạy</span><a id="clr" style="color:var(--mut)">Xóa</a></div>
+  </div>
+  <div id="hint" class="hint">
+    <b>Cách dùng:</b><br>
+    1. Nhập API key ở tab <b>Cài đặt</b> (làm một lần).<br>
+    2. Bấm <b>Bắt đầu nghe</b>, rồi bấm <b>Cửa sổ nổi</b>.<br>
+    3. Chuyển sang app live, <b>bật loa ngoài, bỏ tai nghe</b>.<br>
+    Phụ đề tiếng Việt sẽ hiện ở cửa sổ nổi và ở đây.
+  </div>
+  <div id="list"></div>
+</section>
+
+<!-- COMMENTS -->
+<section id="cm">
+  <div class="bar">
+    <div class="row">
+      <label class="b p" for="shot">📷 Chọn ảnh màn hình</label>
+      <button id="trall" class="b">Dịch tất cả</button>
+    </div>
+    <input id="shot" type="file" accept="image/*" style="display:none">
+    <div class="st"><span id="cstat">Chụp màn hình khung chat rồi chọn ảnh, hoặc dán chữ bên dưới.</span><a id="cclr" style="color:var(--mut)">Xóa</a></div>
+  </div>
+  <textarea id="paste" placeholder="Dán bình luận vào đây (mỗi dòng một bình luận)"></textarea>
+  <div class="row" style="margin:8px 0 14px"><button id="addc" class="b">Thêm vào danh sách</button></div>
+  <div id="clist"></div>
+  <div class="f">Bấm vào một bình luận để dịch, bấm lần nữa để ẩn bản dịch.</div>
+</section>
+
+<!-- SETTINGS -->
+<section id="set">
+  <h3>Dịch vụ AI</h3>
+  <div class="f">Nhà cung cấp (Groq có gói miễn phí)</div>
+  <select id="prov"><option value="groq">Groq (khuyên dùng)</option><option value="openai">OpenAI</option></select>
+  <div class="f">API key (chỉ lưu trên điện thoại của bạn)</div>
+  <input id="key" type="password" autocomplete="off" placeholder="gsk_... hoặc sk-...">
+  <h3>Giọng nói</h3>
+  <div class="f">Ngôn ngữ người nói</div>
+  <select id="lang"><option value="auto">Tự nhận (Anh / Trung / Nhật)</option><option value="en">Tiếng Anh</option><option value="zh">Tiếng Trung</option><option value="ja">Tiếng Nhật</option></select>
+  <div class="f">Độ nhạy micro: <span id="sensv"></span> (tăng nếu app bỏ sót câu nói nhỏ)</div>
+  <input id="sens" type="range" min="1" max="10" step="1">
+  <h3>Nâng cao</h3>
+  <div class="f">Địa chỉ API</div><input id="base">
+  <div class="f">Model nhận dạng giọng nói</div><input id="stt">
+  <div class="f">Model dịch</div><input id="llm">
+  <div class="f">Model đọc ảnh bình luận</div><input id="vision">
+  <div class="row" style="margin-top:16px">
+    <button id="save" class="b p">Lưu</button>
+    <button id="test" class="b">Thử kết nối</button>
+  </div>
+  <div id="tres" class="f"></div>
+</section>
+</main>
+<nav>
+  <button data-t="live" class="on">🎙 Live</button>
+  <button data-t="cm">💬 Bình luận</button>
+  <button data-t="set">⚙️ Cài đặt</button>
+</nav>
+</div>
+<video id="pv" muted playsinline></video>
+
+<script>
+(function(){
+'use strict';
+const $=s=>document.querySelector(s);
+const el=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e};
+const DEF={
+  groq:{base:'https://api.groq.com/openai/v1',stt:'whisper-large-v3-turbo',llm:'llama-3.3-70b-versatile',vision:'meta-llama/llama-4-scout-17b-16e-instruct'},
+  openai:{base:'https://api.openai.com/v1',stt:'whisper-1',llm:'gpt-4o-mini',vision:'gpt-4o-mini'}
+};
+let S=Object.assign({provider:'groq',key:'',lang:'auto',sens:6},DEF.groq);
+try{Object.assign(S,JSON.parse(localStorage.getItem('dl_settings')||'{}'))}catch(e){}
+
+/* ---------- tabs ---------- */
+function show(id){
+  document.querySelectorAll('section').forEach(s=>s.classList.toggle('on',s.id===id));
+  document.querySelectorAll('nav button').forEach(b=>b.classList.toggle('on',b.dataset.t===id));
+}
+document.querySelectorAll('nav button').forEach(b=>b.onclick=()=>show(b.dataset.t));
+
+/* ---------- API ---------- */
+async function api(path,opts){
+  if(!S.key) throw new Error('Chưa nhập API key (tab Cài đặt)');
+  opts=opts||{};
+  const r=await fetch(S.base.replace(/\/$/,'')+path,Object.assign({},opts,{headers:Object.assign({Authorization:'Bearer '+S.key},opts.headers||{})}));
+  if(!r.ok){const t=await r.text();throw new Error(r.status+': '+t.slice(0,180))}
+  return r.json();
+}
+async function chat(messages,model,temp){
+  const j=await api('/chat/completions',{method:'POST',headers:{'Content-Type':'application/json'},
+    body:JSON.stringify({model:model,temperature:temp,messages:messages})});
+  return ((j.choices&&j.choices[0]&&j.choices[0].message.content)||'').trim();
+}
+const SYS='Bạn là phiên dịch viên cho buổi live stream. Dịch sang tiếng Việt tự nhiên, đúng văn nói, giữ nguyên emoji và tên riêng. Chỉ trả về bản dịch, không giải thích, không thêm dấu ngoặc kép. Nếu văn bản đã là tiếng Việt thì giữ nguyên.';
+async function translate(text,ctxLines){
+  let u=text;
+  if(ctxLines&&ctxLines.length) u='[Ngữ cảnh trước, KHÔNG dịch lại]\n'+ctxLines.join('\n')+'\n\n[Dịch đoạn này]\n'+text;
+  return chat([{role:'system',content:SYS},{role:'user',content:u}],S.llm,0.2);
+}
+async function transcribe(wav){
+  const fd=new FormData();
+  fd.append('file',new File([wav],'a.wav',{type:'audio/wav'}));
+  fd.append('model',S.stt);
+  fd.append('response_format','verbose_json');
+  fd.append('temperature','0');
+  if(S.lang!=='auto') fd.append('language',S.lang);
+  return api('/audio/transcriptions',{method:'POST',body:fd});
+}
+const JUNK=[/thanks? for watching/i,/thank you\.?$/i,/subtitles? by/i,/amara\.org/i,/ご視聴ありがとうございました/,/チャンネル登録/,/字幕/,/请不吝点赞/,/点赞订阅/,/谢谢观看/,/^[\s.。,，!！?？♪~-]*$/];
+function isJunk(t){return t.length<2||JUNK.some(r=>r.test(t))}
+function noSpeech(j){const s=j.segments||[];return s.length>0&&s.every(x=>x.no_speech_prob>0.6)}
+
+/* ---------- audio helpers ---------- */
+function downsample(b,from,to){
+  if(to>=from) return b;
+  const ratio=from/to,n=Math.floor(b.length/ratio),out=new Float32Array(n);
+  for(let i=0;i<n;i++){
+    const s=Math.floor(i*ratio),e=Math.min(b.length,Math.floor((i+1)*ratio));
+    let sum=0;for(let k=s;k<e;k++)sum+=b[k];
+    out[i]=sum/((e-s)||1);
+  }
+  return out;
+}
+function wavEncode(f,sr){
+  const b=new ArrayBuffer(44+f.length*2),v=new DataView(b);
+  const w=(o,s)=>{for(let i=0;i<s.length;i++)v.setUint8(o+i,s.charCodeAt(i))};
+  w(0,'RIFF');v.setUint32(4,36+f.length*2,true);w(8,'WAVE');w(12,'fmt ');
+  v.setUint32(16,16,true);v.setUint16(20,1,true);v.setUint16(22,1,true);
+  v.setUint32(24,sr,true);v.setUint32(28,sr*2,true);v.setUint16(32,2,true);v.setUint16(34,16,true);
+  w(36,'data');v.setUint32(40,f.length*2,true);
+  let o=44;
+  for(let i=0;i<f.length;i++){const s=Math.max(-1,Math.min(1,f[i]));v.setInt16(o,s<0?s*0x8000:s*0x7fff,true);o+=2}
+  return new Blob([b],{type:'audio/wav'});
+}
+
+/* ---------- live ---------- */
+let running=false,stream=null,ctx=null,proc=null,wake=null,keep=null;
+let buf=[],bufLen=0,silence=0,hasSpeech=false;
+const MAXS=9,MINS=2.5,SIL=0.55,PRE=0.4;
+const recent=[],history=[];
+
+function addLive(){
+  $('#hint').style.display='none';
+  const d=el('div','it'),v=el('div','vi','…'),s=el('div','src','');
+  d.append(v,s);$('#list').append(d);
+  while($('#list').children.length>120)$('#list').firstChild.remove();
+  $('#live').scrollTop=1e9;
+  return {d:d,v:v,s:s};
+}
+async function handleChunk(wav){
+  const it=addLive();
+  try{
+    const j=await transcribe(wav);
+    const text=(j.text||'').trim();
+    if(!text||isJunk(text)||noSpeech(j)){it.d.remove();return}
+    it.s.textContent=text;
+    const vi=await translate(text,history.slice(-2));
+    it.v.textContent=vi;
+    history.push(text);if(history.length>6)history.shift();
+    recent.push(vi);if(recent.length>4)recent.shift();
+    draw();
+    $('#live').scrollTop=1e9;
+  }catch(e){
+    it.d.classList.add('err');it.v.textContent='Lỗi: '+e.message;
+  }
+}
+function flush(){
+  const sr=ctx.sampleRate;let n=0;buf.forEach(b=>n+=b.length);
+  const all=new Float32Array(n);let o=0;buf.forEach(b=>{all.set(b,o);o+=b.length});
+  buf=[];bufLen=0;silence=0;hasSpeech=false;
+  handleChunk(wavEncode(downsample(all,sr,16000),Math.min(sr,16000)));
+}
+function onAudio(f){
+  const sr=ctx.sampleRate,dur=f.length/sr;
+  let sum=0;for(let i=0;i<f.length;i++)sum+=f[i]*f[i];
+  const rms=Math.sqrt(sum/f.length);
+  $('#lvl i').style.width=Math.min(100,rms*700)+'%';
+  const thr=0.0025*(11-S.sens);
+  buf.push(f);bufLen+=dur;
+  if(rms>thr){hasSpeech=true;silence=0}else silence+=dur;
+  if(!hasSpeech){
+    while(bufLen>PRE&&buf.length>1){bufLen-=buf[0].length/sr;buf.shift()}
+    return;
+  }
+  if((bufLen>=MINS&&silence>=SIL)||bufLen>=MAXS)flush();
+}
+async function start(){
+  if(!S.key){alert('Hãy nhập API key ở tab Cài đặt trước.');show('set');return}
+  try{
+    stream=await navigator.mediaDevices.getUserMedia({audio:{echoCancellation:false,noiseSuppression:false,autoGainControl:true}});
+  }catch(e){alert('Không mở được micro: '+e.message);return}
+  ctx=new (window.AudioContext||window.webkitAudioContext)();
+  try{await ctx.resume()}catch(e){}
+  const src=ctx.createMediaStreamSource(stream);
+  proc=ctx.createScriptProcessor(4096,1,1);
+  const mute=ctx.createGain();mute.gain.value=0;
+  src.connect(proc);proc.connect(mute);mute.connect(ctx.destination);
+  proc.onaudioprocess=e=>onAudio(new Float32Array(e.inputBuffer.getChannelData(0)));
+  buf=[];bufLen=0;silence=0;hasSpeech=false;
+  running=true;
+  $('#go').textContent='■ Dừng';$('#go').classList.remove('p');$('#go').classList.add('r');
+  try{if(navigator.wakeLock)wake=await navigator.wakeLock.request('screen')}catch(e){}
+  keep=setInterval(()=>{
+    if(!running)return;
+    if(ctx.state!=='running')ctx.resume().catch(()=>{});
+    $('#stat').textContent=ctx.state==='running'?'Đang nghe…':'Micro bị tạm dừng ('+ctx.state+'), quay lại app này để tiếp tục';
+  },1500);
+  $('#stat').textContent='Đang nghe…';
+}
+function stop(){
+  running=false;
+  clearInterval(keep);
+  if(hasSpeech&&ctx&&buf.length)flush();
+  try{proc&&proc.disconnect()}catch(e){}
+  try{stream&&stream.getTracks().forEach(t=>t.stop())}catch(e){}
+  try{ctx&&ctx.close()}catch(e){}
+  try{wake&&wake.release()}catch(e){}
+  $('#go').textContent='▶ Bắt đầu nghe';$('#go').classList.add('p');$('#go').classList.remove('r');
+  $('#stat').textContent='Đã dừng';$('#lvl i').style.width='0';
+}
+$('#go').onclick=()=>running?stop():start();
+$('#clr').onclick=()=>{$('#list').innerHTML='';recent.length=0;history.length=0;draw()};
+document.addEventListener('visibilitychange',()=>{if(!document.hidden&&running&&ctx&&ctx.state!=='running')ctx.resume().catch(()=>{})});
+
+/* ---------- floating window (Picture-in-Picture) ---------- */
+const cv=document.createElement('canvas');cv.width=640;cv.height=360;
+const g=cv.getContext('2d');
+function wrap(t,max){
+  const words=t.split(' '),lines=[];let cur='';
+  for(const w of words){
+    const test=cur?cur+' '+w:w;
+    if(g.measureText(test).width>max&&cur){lines.push(cur);cur=w}else cur=test;
+  }
+  if(cur)lines.push(cur);
+  return lines;
+}
+function draw(){
+  g.fillStyle='#000';g.fillRect(0,0,640,360);
+  g.font='600 28px -apple-system, Helvetica, Arial, sans-serif';g.textBaseline='bottom';
+  if(!recent.length){g.fillStyle='#8b97ab';g.fillText('Đang chờ lời thoại…',20,70);return}
+  let y=340;
+  for(let i=recent.length-1;i>=0&&y>30;i--){
+    const lines=wrap(recent[i],600);
+    g.fillStyle=i===recent.length-1?'#ffffff':'#7f8aa0';
+    for(let k=lines.length-1;k>=0&&y>30;k--){g.fillText(lines[k],20,y);y-=36}
+    y-=10;
+  }
+}
+draw();
+setInterval(draw,700);
+$('#pipb').onclick=async()=>{
+  const v=$('#pv');
+  try{
+    draw();
+    if(!v.srcObject){
+      if(!cv.captureStream)throw new Error('Trình duyệt không hỗ trợ captureStream');
+      v.srcObject=cv.captureStream(5);
+    }
+    v.muted=true;
+    await v.play();
+    if(v.webkitSupportsPresentationMode&&v.webkitSupportsPresentationMode('picture-in-picture')){
+      v.webkitSetPresentationMode('picture-in-picture');
+    }else if(v.requestPictureInPicture){
+      await v.requestPictureInPicture();
+    }else throw new Error('Thiết bị không hỗ trợ cửa sổ nổi');
+  }catch(e){alert('Không bật được cửa sổ nổi: '+e.message)}
+};
+
+/* ---------- comments ---------- */
+function addComment(user,text){
+  const c=el('div','c');
+  if(user)c.append(el('div','u',user));
+  c.append(el('div','t',text));
+  const v=el('div','v');c.append(v);
+  c.onclick=()=>trComment(v,text);
+  $('#clist').append(c);
+  return {v:v,text:text};
+}
+async function trComment(v,text){
+  if(v.dataset.done){v.style.display=v.style.display==='block'?'none':'block';return}
+  if(v.dataset.busy)return;
+  v.style.display='block';v.textContent='Đang dịch…';v.dataset.busy=1;
+  try{v.textContent=await translate(text,[]);v.dataset.done=1}
+  catch(e){v.textContent='Lỗi: '+e.message}
+  delete v.dataset.busy;
+}
+$('#addc').onclick=()=>{
+  const lines=$('#paste').value.split('\n').map(s=>s.trim()).filter(Boolean);
+  lines.forEach(l=>addComment('',l));
+  $('#paste').value='';
+};
+$('#trall').onclick=async()=>{
+  const cs=[...document.querySelectorAll('#clist .c')];
+  for(const c of cs){
+    const v=c.querySelector('.v');
+    if(!v.dataset.done)await trComment(v,c.querySelector('.t').textContent);
+    else v.style.display='block';
+  }
+};
+$('#cclr').onclick=()=>{$('#clist').innerHTML=''};
+function loadImage(file){
+  return new Promise((res,rej)=>{
+    const url=URL.createObjectURL(file),img=new Image();
+    img.onload=()=>{URL.revokeObjectURL(url);res(img)};
+    img.onerror=()=>rej(new Error('Không đọc được ảnh'));
+    img.src=url;
+  });
+}
+$('#shot').onchange=async e=>{
+  const f=e.target.files[0];e.target.value='';
+  if(!f)return;
+  const st=$('#cstat');
+  try{
+    st.textContent='Đang đọc ảnh…';
+    const img=await loadImage(f);
+    const sc=Math.min(1,1400/Math.max(img.width,img.height));
+    const c=document.createElement('canvas');c.width=Math.round(img.width*sc);c.height=Math.round(img.height*sc);
+    c.getContext('2d').drawImage(img,0,0,c.width,c.height);
+    const data=c.toDataURL('image/jpeg',0.82);
+    const prompt='Đây là ảnh chụp màn hình một buổi live stream. Hãy trích xuất CHÍNH XÁC các bình luận của người xem trong khung chat, đúng ngôn ngữ gốc, bỏ qua phụ đề, tiêu đề và giao diện. Chỉ trả về một mảng JSON, mỗi phần tử có dạng {"user":"tên người bình luận hoặc rỗng","text":"nội dung"}. Không thêm chữ nào khác.';
+    const out=await chat([{role:'user',content:[{type:'text',text:prompt},{type:'image_url',image_url:{url:data}}]}],S.vision,0);
+    const m=out.match(/\[[\s\S]*\]/);
+    if(!m)throw new Error('Không tìm thấy bình luận trong ảnh');
+    const arr=JSON.parse(m[0]);
+    let n=0;
+    arr.forEach(x=>{
+      if(typeof x==='string'){if(x.trim()){addComment('',x.trim());n++}}
+      else if(x&&x.text){addComment(x.user||'',String(x.text));n++}
+    });
+    st.textContent='Đã đọc '+n+' bình luận. Bấm vào từng dòng để dịch.';
+  }catch(err){st.textContent='Lỗi: '+err.message}
+};
+
+/* ---------- settings ---------- */
+function fill(){
+  $('#prov').value=S.provider;$('#key').value=S.key;$('#lang').value=S.lang;
+  $('#sens').value=S.sens;$('#sensv').textContent=S.sens;
+  $('#base').value=S.base;$('#stt').value=S.stt;$('#llm').value=S.llm;$('#vision').value=S.vision;
+}
+$('#sens').oninput=()=>{$('#sensv').textContent=$('#sens').value};
+$('#prov').onchange=()=>{const d=DEF[$('#prov').value];$('#base').value=d.base;$('#stt').value=d.stt;$('#llm').value=d.llm;$('#vision').value=d.vision};
+function save(){
+  S={provider:$('#prov').value,key:$('#key').value.trim(),lang:$('#lang').value,sens:+$('#sens').value,
+     base:$('#base').value.trim(),stt:$('#stt').value.trim(),llm:$('#llm').value.trim(),vision:$('#vision').value.trim()};
+  try{localStorage.setItem('dl_settings',JSON.stringify(S))}catch(e){}
+}
+$('#save').onclick=()=>{save();$('#tres').textContent='Đã lưu.'};
+$('#test').onclick=async()=>{
+  save();$('#tres').textContent='Đang thử…';
+  try{$('#tres').textContent='OK. "Hello, how are you?" → '+await translate('Hello, how are you?',[])}
+  catch(e){$('#tres').textContent='Lỗi: '+e.message}
+};
+fill();
+})();
+</script>
+</body>
+</html>
